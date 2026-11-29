@@ -1,0 +1,27 @@
+# Build output
+*.iso
+*.img
+*.tar
+*.tar.gz
+*.log
+
+# Temporary files
+.tmp/
+.cache/
+
+# Private keys
+*.private
+*.secret
+*.asc
+*.gpg~
+# Debian Live Build output
+.build/
+binary/
+chroot/
+cache/
+*.contents
+*.files
+*.packages
+binary.modified_timestamps
+chroot.files
+chroot.packages.*

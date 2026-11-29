@@ -1,0 +1,2 @@
+PS1='C:${PWD//\//\\}> '
+NEWLINE_BEFORE_PROMPT=no
